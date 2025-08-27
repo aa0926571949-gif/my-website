@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中秋節禮品｜月圓好禮官方網站</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0; font-family:"Noto Sans TC",sans-serif; background:#fffaf5; color:#2a1f1a;}
+    header, footer {background:#f8f1e7; padding:16px; text-align:center;}
+    nav a {margin:0 12px; text-decoration:none; color:#7a5a46; font-weight:600;}
+    .hero {padding:60px 20px; text-align:center;}
+    .hero h1 {font-size:36px; margin-bottom:12px;}
+    .products {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; padding:40px 20px;}
+    .product {background:#fff; border:1px solid #e8ded1; border-radius:12px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,.05);}
+    .product img {width:100%; height:auto;}
+    .product .text {padding:16px;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">首頁</a>
+      <a href="order.html">訂購</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>月圓人團圓，送上最好的中秋心意</h1>
+    <p>精選月餅、蛋黃酥與禮盒組合，不過甜、不膩口，企業與家庭送禮首選。</p>
+    <p><a href="order.html">👉 立即訂購</a></p>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1599123677882-0a9b87a311b2?q=80&w=1600&auto=format&fit=crop" alt="綜合月餅禮盒">
+      <div class="text">
+        <h3>綜合月餅禮盒（8入）</h3>
+        <p>奶黃 × 蓮蓉 × 抹茶紅豆 × 烏龍堅果，每盒 8 入，附提袋。</p>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1616756738993-46d7a77efe32?q=80&w=1600&auto=format&fit=crop" alt="蛋黃酥禮盒">
+      <div class="text">
+        <h3>手作蛋黃酥（6入）</h3>
+        <p>香酥千層外皮、Q 彈紅豆餡搭配整顆鹹蛋黃，人氣 NO.1。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <small>© <span id="y"></span> 月圓好禮</small>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
